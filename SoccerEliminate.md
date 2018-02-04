@@ -1,0 +1,2 @@
+SoccerEliminate Task is within the prescribed period of time, the three or more of the same football row or column in the form of elimination, get good grades.Attention must race against time, to win the final victory.Come on!
+![](https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/4d/d2/df/4dd2df4d-2400-c92f-dbfc-5d9483882fe3/pr_source.jpg/0x0ss.jpg)
